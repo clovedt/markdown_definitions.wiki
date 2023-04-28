@@ -6,3 +6,5 @@ this will show
 test of [booked revenue]
 
 [gross margin]: grossmargin
+
+[gross margin] is the total net sales

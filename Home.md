@@ -1,23 +1,23 @@
 Welcome to the markdown_definitions wiki!
 
-[booked revenue]: Booked Revenue
+[bookedrevenue]: Booked Revenue
 
-[net revenue]: Net Revenue
+[netrevenue]: Net Revenue
 
-[COGS]: Cost of Goods Sold
+[cogs]: Cost of Goods Sold
 
-[CM]: ContributionMargin
+[cm]: ContributionMargin
 
-[Fees]: Variable Fees
-[Returns]: Returns
+[fees]: Variable Fees
+[returns]: Returns
 
-[Bad Debt]: Bad Debt
+[bad_debt]: Bad Debt
 
-[CMAM]: Contribution Margin After Marketing
+[cmam]: contribution_margin_after_marketing
 
-[AM]: After marketing: Variable Marketing Spend
-[EV]: Expected Value
-[Realized Value]: Realized Value
+[am]: after_marketing_variable_marketing_spend
+[ev]: Expected Value
+[realized_value]: Realized Value
 [Unrealized Value]: Unrealized Value
 
-To undersatnd the [CMAM] we must look at what [AM] actually means.  It is based on the direct marketing spend which is [CM]
+To undersatnd the [cmam] we must look at what [am] actually means.  It is based on the direct marketing spend which is [cm]

@@ -6,7 +6,7 @@ Welcome to the markdown_definitions wiki!
 
 [COGS]: Cost of Goods Sold
 
-[CM]: Contribution Margin
+[CM]: ContributionMargin.com
 
 [Fees]: Variable Fees
 [Returns]: Returns
@@ -20,4 +20,4 @@ Welcome to the markdown_definitions wiki!
 [Realized Value]: Realized Value
 [Unrealized Value]: Unrealized Value
 
-To undersatnd the [CMAM] we must look at what [AM] actually means.  It is based on the direct marketing spend
+To undersatnd the [CMAM] we must look at what [AM] actually means.  It is based on the direct marketing spend which is [CM]

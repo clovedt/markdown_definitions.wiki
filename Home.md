@@ -2,7 +2,7 @@ Welcome to the markdown_definitions wiki!
 
 [bookedrevenue]: Booked Revenue
 [net_revenue]: Net Revenue
-[gm]: an alternative name for [[net_revenue}}
+[gm]: an alternative name for [[net_revenue]]
 
 [cogs]: Cost of Goods Sold
 

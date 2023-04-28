@@ -3,7 +3,9 @@ Welcome to the markdown_definitions wiki!
 [booked revenue]: Booked Revenue
 
 [net revenue]: Net Revenue
+
 [COGS]: Cost of Goods Sold
+
 [CM]: Contribution Margin
 [Fees]: Variable Fees
 [Returns]: Returns
@@ -14,9 +16,4 @@ Welcome to the markdown_definitions wiki!
 [Realized Value]: Realized Value
 [Unrealized Value]: Unrealized Value
 
-
-test of [booked revenue]
-
-[gross margin]: grossmargin
-
-[gross margin] is the total net sales
+To undersatnd the [CMAM] we must look at what [AM] actually means.  It is based on the direct marketing spend

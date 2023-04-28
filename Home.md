@@ -4,3 +4,5 @@ Welcome to the markdown_definitions wiki!
 this will show
 
 test of [booked revenue]
+
+[gross margin]

@@ -1,6 +1,6 @@
 Welcome to the markdown_definitions wiki!
 
-[booked revenue]: combinedcuriosity.com
+[booked revenue]: Booked Revenue
 this will show
 
 test of [booked revenue]

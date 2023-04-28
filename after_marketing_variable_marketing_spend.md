@@ -1,0 +1,1 @@
+if am is now defined how can I reference it in other pages?

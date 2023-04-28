@@ -6,7 +6,7 @@ Welcome to the markdown_definitions wiki!
 
 [COGS]: Cost of Goods Sold
 
-[CM]: ContributionMargin.com
+[CM]: ContributionMargin
 
 [Fees]: Variable Fees
 [Returns]: Returns

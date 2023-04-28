@@ -1,6 +1,6 @@
 Welcome to the markdown_definitions wiki!
 
-[[booked revenue | gross revenue | top line]]: Booked Revenue
+[[booked revenue | gross revenue | top line]]: This is the total sales
 [net_revenue]: Net Revenue
 [gm]: an alternative name for [[net_revenue]]
 

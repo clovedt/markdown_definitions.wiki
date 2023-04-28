@@ -7,10 +7,14 @@ Welcome to the markdown_definitions wiki!
 [COGS]: Cost of Goods Sold
 
 [CM]: Contribution Margin
+
 [Fees]: Variable Fees
 [Returns]: Returns
+
 [Bad Debt]: Bad Debt
+
 [CMAM]: Contribution Margin After Marketing
+
 [AM]: After marketing: Variable Marketing Spend
 [EV]: Expected Value
 [Realized Value]: Realized Value

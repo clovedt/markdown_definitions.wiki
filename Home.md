@@ -6,18 +6,17 @@ Welcome to the markdown_definitions wiki!
 
 [cogs]: Cost of Goods Sold
 
-[cm]: ContributionMargin
+[fees]: Variable Fees 
 
-[fees]: Variable Fees
 [returns]: Returns
 
 [bad_debt]: Bad Debt
 
-[cmam]: contribution_margin_after_marketing
+[ev]: Expected Value 
 
-[am]: after_marketing_variable_marketing_spend
-[ev]: Expected Value
-[realized_value]: Realized Value
-[Unrealized Value]: Unrealized Value
+[realized_value]: Realized Value 
 
-To undersatnd the [cmam] we must look at what [am] actually means.  It is based on the direct marketing spend which is [cm]
+[unrealized_value]: Unrealized Value
+
+
+okay, now I want to reference my variables like [[fees]] and [[cogs]]

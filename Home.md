@@ -19,6 +19,6 @@ Welcome to the markdown_definitions wiki!
 [unrealized_value]: Unrealized Value
 
 
-okay, now I want to reference my variables like [[fees]] and [[cogs]]
+okay, now I want to reference my variables like [[fees]] and [[cogs]] [[top line]]
 
 so now if I talk about [[gm]] what happens?

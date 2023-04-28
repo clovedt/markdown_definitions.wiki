@@ -20,3 +20,5 @@ Welcome to the markdown_definitions wiki!
 
 
 okay, now I want to reference my variables like [[fees]] and [[cogs]]
+
+so now if I talk about [[gm]] what happens?
